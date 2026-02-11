@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Electron App</title>
+        <link rel="stylesheet" href="./index.css">
+    </head>
+    <body>
+        <div class="column">
+            <div class="column">
+                <div class="row">
+                    <div>Identity 1 PrivateKey:</div>
+                    <div id="private-key">none</div>
+                </div>
+            </div>
+            <div class="row">
+                <div>Wallet:</div>
+                <select id="wallet-select">
+                </select>
+            </div>
+            <div class="row">
+                <label for="mneminic-input">menmonic</label>
+                <input type="text" id="mneminic-input">
+                <button id="mnemonic-btn">Submit</button>
+            </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
